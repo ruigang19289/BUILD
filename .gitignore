@@ -1,0 +1,20 @@
+# ISO 镜像
+*.iso
+*.iso.sha256
+
+# RPM 包（本地仓库的包已通过 repo 管理）
+*.rpm
+
+# 大型压缩包/驱动
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+
+# 工作目录
+work-new/
+work-*/
+
+# 临时文件
+*.tmp
+*.log
